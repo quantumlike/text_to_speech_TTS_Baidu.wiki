@@ -1,2 +1,3 @@
-可以有逗号句号
-可以中英文混着
+tested:
+input could include comma, period.
+input could include English.
